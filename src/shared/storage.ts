@@ -28,6 +28,11 @@ const STALE_MODEL_MAP: Record<string, string> = {
   "gemini-1.5-flash": "gemini-2.0-flash",
   "gemini-1.5-pro-latest": "gemini-2.0-flash",
   "gemini-1.5-flash-latest": "gemini-2.0-flash",
+  "llama-3.1-8b-instant": "openai/gpt-oss-20b",
+  "llama-3.1-70b-versatile": "openai/gpt-oss-20b",
+  "llama-3.3-70b-versatile": "openai/gpt-oss-120b",
+  "mixtral-8x7b-32768": "openai/gpt-oss-20b",
+  "gemma2-9b-it": "openai/gpt-oss-20b",
 };
 
 function migrateStaleModels(settings: Settings): Settings {

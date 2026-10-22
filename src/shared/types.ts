@@ -122,7 +122,7 @@ export const DEFAULT_SETTINGS: Settings = {
     groq: {
       provider: "groq",
       apiKey: "",
-      model: "llama-3.3-70b-versatile",
+      model: "openai/gpt-oss-20b",
       enabled: false,
     },
   },

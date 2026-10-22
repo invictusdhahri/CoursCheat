@@ -53,7 +53,7 @@ RabbitRamp routes requests through whichever provider you configure, in priority
 | **OpenAI** | `gpt-4o` | Best overall quality |
 | **Anthropic** | `claude-haiku-4-5-20251001` | Fast and cost-efficient |
 | **Google Gemini** | `gemini-2.0-flash` | Free tier available |
-| **Groq** | `llama-3.3-70b-versatile` | Free tier; OpenAI-compatible API |
+| **Groq** | `openai/gpt-oss-20b` | Free tier; OpenAI-compatible API |
 
 API keys are stored locally in Chrome's extension storage (`chrome.storage.local`) and are never sent anywhere except the provider's own API endpoint.
 
